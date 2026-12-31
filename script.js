@@ -2,6 +2,9 @@
 const APP_STORE_URL = "";
 
 (() => {
+  // 読み込まれたときの ?v= を写真にも付け、古い写真がブラウザに残らないようにする
+  const VERSION = new URL(document.currentScript.src).search;
+
   // ---- 日本語と英語の切り替え。選んだ言語を覚え、選んでいなければ端末の言語に合わせる ----
   const KEY = "develoq.lang";
   const root = document.documentElement;
@@ -61,7 +64,7 @@ const APP_STORE_URL = "";
     const shelf = document.querySelector(".shelf");
     const gap = can.getBoundingClientRect().left + can.offsetWidth / 2 - shelf.getBoundingClientRect().left - shelf.clientWidth / 2;
     shelf.scrollBy({ left: gap, behavior: calm ? "auto" : "smooth" });
-    const url = `images/sheet-${can.dataset.film}.webp`;
+    const url = `images/sheet-${can.dataset.film}.webp${VERSION}`;
     const image = new Image();
     image.src = url;
     try { await image.decode(); } catch { return; }
