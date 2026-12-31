@@ -98,9 +98,9 @@ h2 { font-size: clamp(2.5rem, 7.2vw, 6.4rem); }
 .shelf::-webkit-scrollbar { display: none; }
 .shelf-row { display: flex; gap: 14px; width: max-content; margin: 0 auto; padding: 22px var(--pad) 12px; }
 .can { flex: none; width: 92px; text-align: center; font-size: .78rem; line-height: 1.3; }
-.can i { display: block; height: 143px; background: url(images/cans.webp?v=20261231-2) calc(var(--n) * 100% / 14) 0 / 1500% 100%; transition: transform .35s var(--ease); }
+.can i { display: block; height: 143px; background: url(images/cans.webp?v=20261231-3) calc(var(--n) * 100% / 14) 0 / 1500% 100%; transition: transform .35s var(--ease); }
 .can b { display: block; margin-top: 10px; font-weight: 500; color: var(--soft); white-space: nowrap; }
-.can.raw i { height: 90px; margin: 38px 0 15px; background: url(images/sheet-original.webp?v=20261231-2) 0 0 / 300% 300%; border-radius: 6px; }
+.can.raw i { height: 90px; margin: 38px 0 15px; background: url(images/sheet-original.webp?v=20261231-3) 0 0 / 300% 300%; border-radius: 6px; }
 .can:hover i { transform: translateY(-5px); }
 .can:active i { transform: translateY(3px) scale(.97); }
 .can[aria-pressed="true"] i { transform: translateY(-10px); }
