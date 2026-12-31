@@ -153,9 +153,6 @@ html[lang="ja"] .facts dt { font-weight: 900; }
 
 footer { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 32px; padding: 44px var(--pad) max(44px, env(safe-area-inset-bottom)); font-size: .92rem; }
 footer a { text-underline-offset: 4px; }
-.credits { flex: 1 1 100%; color: var(--soft); font-size: .84rem; }
-.credits summary { cursor: pointer; padding: 10px 0; width: fit-content; }
-.credits ul { list-style: none; padding: 0; margin-top: 12px; display: flex; flex-wrap: wrap; gap: 4px 24px; }
 
 /* プライバシーポリシー */
 .legal main { max-width: 46rem; margin: 0 auto; padding: clamp(120px, 16vw, 190px) 24px 120px; }
