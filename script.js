@@ -1,3 +1,6 @@
+// App Storeで公開したら、ここにアプリのURLを入れる。全部のボタンがダウンロードのリンクに変わる。
+const APP_STORE_URL = "";
+
 (() => {
   // ---- 日本語と英語の切り替え。選んだ言語を覚え、選んでいなければ端末の言語に合わせる ----
   const KEY = "develoq.lang";
@@ -117,6 +120,7 @@
       localStorage.setItem(KEY, b.dataset.lang);
       applyLang(b.dataset.lang);
     }));
+    if (APP_STORE_URL) document.querySelectorAll(".store").forEach((a) => { a.href = APP_STORE_URL; });
     startCompare();
     startBatch();
     startHold();
