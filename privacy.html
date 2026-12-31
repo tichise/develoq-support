@@ -2,42 +2,34 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title data-ja="Develoq プライバシーポリシー" data-en="Develoq Privacy Policy">Develoq プライバシーポリシー</title>
-    <meta name="theme-color" content="#FBF7F2">
+    <meta name="theme-color" content="#0B0B0C">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Rubik:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Zen+Kaku+Gothic+New:wght@400;500;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="images/app-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="images/app-icon.png">
     <script src="script.js"></script>
 </head>
-<body>
+<body class="legal">
 
-<nav class="nav scrolled">
-    <div class="container">
-        <a href="index.html" class="nav-brand"><img src="images/app-icon.png" alt="" class="brand-mark">Develoq</a>
-        <div class="nav-tools">
-            <a href="index.html" class="nav-back"><i class="fas fa-arrow-left" aria-hidden="true"></i><span lang="ja">サポート</span><span lang="en">Support</span></a>
-            <div class="lang-toggle" role="group" aria-label="Language">
-                <button type="button" data-lang="ja">JA</button>
-                <button type="button" data-lang="en">EN</button>
-            </div>
+<header class="bar">
+    <a href="./" class="brand"><img src="images/app-icon.png" alt="" width="28" height="28">Develoq</a>
+    <nav>
+        <a href="./#help"><span lang="ja">困ったとき</span><span lang="en">Help</span></a>
+        <div class="langs" role="group" aria-label="Language">
+            <button type="button" data-lang="ja">JA</button>
+            <button type="button" data-lang="en">EN</button>
         </div>
-    </div>
-</nav>
+    </nav>
+</header>
 
-<main class="legal-page">
-    <div class="container">
-        <header class="legal-header">
-            <span class="eyebrow"><span class="dot"></span><span lang="ja">法的情報</span><span lang="en">Legal</span></span>
-            <h1><span lang="ja">プライバシーポリシー</span><span lang="en">Privacy Policy</span></h1>
-            <p class="legal-last-updated"><span lang="ja">最終更新日: 2026年12月31日</span><span lang="en">Last updated: December 31, 2026</span></p>
-        </header>
-
-        <article class="legal-article" lang="ja">
+<main>
+    <h1><span lang="ja">プライバシー<wbr>ポリシー</span><span lang="en">Privacy Policy</span></h1>
+    <p class="date"><span lang="ja">最終更新日: 2026年12月31日</span><span lang="en">Last updated: December 31, 2026</span></p>
+        <article lang="ja">
             <p>Develoqは、個人情報を集めません。写真は、お使いの端末の中だけで加工し、開発者へ送りません。</p>
             <h2>1. アプリが使うもの</h2>
             <p>次のものを使います。アプリが開発者へ送ることはありません。</p>
@@ -62,7 +54,7 @@
             <h2>6. 変更</h2>
             <p>内容を変えたときは、このページを書き換え、最終更新日を新しくします。</p>
         </article>
-        <article class="legal-article" lang="en">
+        <article lang="en">
             <p>Develoq does not collect personal information. Your photos are processed only on your device and are never sent to the developer.</p>
             <h2>1. What the app uses</h2>
             <p>The app uses the following and never sends it to the developer.</p>
@@ -87,7 +79,6 @@
             <h2>6. Changes</h2>
             <p>If this policy changes, we update this page and the date above.</p>
         </article>
-    </div>
 </main>
 
 </body>
