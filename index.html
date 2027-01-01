@@ -2,136 +2,14 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title data-ja="Develoq" data-en="Develoq">Develoq</title>
-    <meta name="description" content="iPhoneの写真を、まとめて現像する。Develop your iPhone photos together.">
-    <meta property="og:title" content="Develoq">
-    <meta property="og:image" content="https://tichise.github.io/develoq-support/images/og.jpg?v=20261231-4">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#0B0B0C">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Zen+Kaku+Gothic+New:wght@400;500;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261231-4">
-    <link rel="icon" href="images/app-icon.png?v=20261231-4" type="image/png">
-    <link rel="apple-touch-icon" href="images/app-icon.png?v=20261231-4">
-    <script src="script.js?v=20261231-4"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Develoq</title>
+    <link rel="canonical" href="https://apps.omicro.tokyo/develoq/">
+    <!-- アプリの 0.3.1（ビルド3）とストアの設定がこの URL を使っているので、消さずに新しい場所へ送る -->
+    <script>location.replace("https://apps.omicro.tokyo/develoq/" + location.hash);</script>
+    <meta http-equiv="refresh" content="1; url=https://apps.omicro.tokyo/develoq/">
 </head>
-<body>
-
-<header class="bar">
-    <a href="#top" class="brand"><img src="images/app-icon.png?v=20261231-4" alt="" width="28" height="28">Develoq</a>
-    <nav>
-        <a href="#help"><span lang="ja">困ったとき</span><span lang="en">Help</span></a>
-        <div class="langs" role="group" aria-label="Language">
-            <button type="button" data-lang="ja">JA</button>
-            <button type="button" data-lang="en">EN</button>
-        </div>
-    </nav>
-</header>
-
-<main>
-<section class="hero" id="top">
-    <div class="shot compare" id="compare">
-        <picture><source media="(max-aspect-ratio: 4/5)" srcset="images/hero-before-m.webp?v=20261231-4"><img src="images/hero-before.webp?v=20261231-4" alt="" fetchpriority="high"></picture>
-        <div class="after"><picture><source media="(max-aspect-ratio: 4/5)" srcset="images/hero-after-m.webp?v=20261231-4"><img src="images/hero-after.webp?v=20261231-4" alt="" fetchpriority="high"></picture></div>
-        <div class="line" aria-hidden="true"><span></span></div>
-        <input type="range" min="0" max="100" value="0" aria-label="加工前と加工後を比べる / Compare before and after">
-    </div>
-    <div class="hero-text">
-        <h1><span lang="ja">旅を、<br>現像する。</span><span lang="en">Develop<br>the trip.</span></h1>
-        <p><span lang="ja">暗く写った空も、くすんだ色も。<br>iPhoneの写真を、その場で見た色へ。</span><span lang="en">Dark skies, dull colors.<br>Bring your iPhone photos back to what you saw.</span></p>
-        <a class="store"><span class="soon"><span lang="ja">App Storeで近日公開</span><span lang="en">Coming soon to the App Store</span></span><span class="live"><span lang="ja">App Storeでダウンロード</span><span lang="en">Download on the App Store</span></span></a>
-    </div>
-    <p class="hero-foot"><span><span lang="ja">iPhone / iPadアプリ</span><span lang="en">iPhone and iPad app</span></span><span class="hint"><span lang="ja">左右に動かして比べる</span><span lang="en">Drag to compare</span></span></p>
-</section>
-
-<section class="batch" id="batch">
-    <div class="lead">
-        <h2><span lang="ja">まとめて、いちどに。</span><span lang="en">All at once.</span></h2>
-        <p><span lang="ja">撮った写真を並べて、フィルムを1本選ぶだけ。合わない1枚は、その写真だけ直せます。</span><span lang="en">Line up your photos and pick one film. If one photo doesn’t fit, adjust just that one.</span></p>
-    </div>
-    <div class="sheet" id="sheet" role="img" aria-label="同じフィルムをかけた風景 / Landscapes with the same film"><div class="frame"></div><div class="frame"></div><div class="frame"></div><div class="frame"></div><div class="frame"></div><div class="frame"></div><div class="frame"></div><div class="frame"></div><div class="frame"></div></div>
-    <p class="note" id="note" aria-live="polite">&nbsp;</p>
-    <div class="shelf" id="shelf" role="group" aria-label="フィルムを選ぶ / Pick a film">
-        <div class="shelf-row">
-                <button type="button" class="can raw" data-film="original" aria-pressed="true" data-ja="加工していない写真" data-en="Before any film"><i></i><b><span lang="ja">オリジナル</span><span lang="en">Original</span></b></button>
-                <button type="button" class="can" data-film="plain" aria-pressed="false" data-ja="見たままに近い、明るく澄んだ昼" data-en="Bright, clear daylight, close to what you saw"><i style="--n:0"></i><b>Johor Bahru</b></button>
-                <button type="button" class="can" data-film="skin" aria-pressed="false" data-ja="肌がきれいに見える、淡くやわらかい光" data-en="Pale, soft light that flatters skin"><i style="--n:1"></i><b>Seoul</b></button>
-                <button type="button" class="can" data-film="pass" aria-pressed="false" data-ja="光をたっぷり入れた、淡い水色の海辺" data-en="A sunlit beach in pale aqua"><i style="--n:2"></i><b>Da Nang</b></button>
-                <button type="button" class="can" data-film="alley" aria-pressed="false" data-ja="影は青緑、灯りは温かい。ざらっとした夜の街" data-en="Teal shadows and warm lamps in a grainy city night"><i style="--n:3"></i><b>Bangkok</b></button>
-                <button type="button" class="can" data-film="porcelain" aria-pressed="false" data-ja="白と青の、透き通った光" data-en="Clear light in white and blue"><i style="--n:4"></i><b>Vienna</b></button>
-                <button type="button" class="can" data-film="slr" aria-pressed="false" data-ja="赤と青が濃い、晴れた日" data-en="A sunny day with rich reds and blues"><i style="--n:5"></i><b>Manila</b></button>
-                <button type="button" class="can" data-film="square" aria-pressed="false" data-ja="澄んだ青と、冷たく白い光" data-en="Crisp blue and cool white light"><i style="--n:6"></i><b>Helsinki</b></button>
-                <button type="button" class="can" data-film="plateau" aria-pressed="false" data-ja="乾いた砂岩と、色の抜けた草と空" data-en="Dry sandstone, faded grass and sky"><i style="--n:7"></i><b>Delhi</b></button>
-                <button type="button" class="can" data-film="towers" aria-pressed="false" data-ja="雨上がりの深い緑と、白く澄んだ光" data-en="Deep green after rain, with clear white light"><i style="--n:8"></i><b>Kuala Lumpur</b></button>
-                <button type="button" class="can" data-film="fort" aria-pressed="false" data-ja="自然なまま濃い、黄色と赤と青と緑" data-en="Natural but rich yellow, red, blue and green"><i style="--n:9"></i><b>Malacca</b></button>
-                <button type="button" class="can" data-film="ruins" aria-pressed="false" data-ja="夕日と、濃い緑。遺跡のれんがが映える" data-en="Sunset and deep green that bring out the brick of old ruins"><i style="--n:10"></i><b>Ayutthaya</b></button>
-                <button type="button" class="can" data-film="neon" aria-pressed="false" data-ja="LED の光る夜の街。澄んだ暗さに、色の残る光" data-en="A city night lit by LEDs, with clear darks and colorful lights"><i style="--n:11"></i><b>Shenzhen</b></button>
-                <button type="button" class="can" data-film="ridge" aria-pressed="false" data-ja="重い霧と、青灰色に沈む景色" data-en="Heavy fog over a blue-gray view"><i style="--n:12"></i><b>San Francisco</b></button>
-                <button type="button" class="can" data-film="dusk" aria-pressed="false" data-ja="暗く沈めて、夕日と赤い屋根を残す" data-en="Dark and moody, keeping the sunset and red roofs"><i style="--n:13"></i><b>Prague</b></button>
-                <button type="button" class="can" data-film="shop" aria-pressed="false" data-ja="夜の街。青い影と、灯りの赤いにじみ" data-en="A city night with blue shadows and a red glow around the lights"><i style="--n:14"></i><b>Hong Kong</b></button>
-        </div>
-    </div>
-</section>
-
-<section class="hold" id="hold">
-    <button type="button" class="shot" id="hold-photo" aria-pressed="false">
-        <picture><source media="(max-aspect-ratio: 4/5)" srcset="images/hold-after-m.webp?v=20261231-4"><img src="images/hold-after.webp?v=20261231-4" alt="" loading="lazy"></picture>
-        <span class="after"><picture><source media="(max-aspect-ratio: 4/5)" srcset="images/hold-before-m.webp?v=20261231-4"><img src="images/hold-before.webp?v=20261231-4" alt="" loading="lazy"></picture></span>
-        <span class="press"><span lang="ja">押している間、オリジナル</span><span lang="en">Hold to see the original</span></span>
-    </button>
-    <div class="hold-text">
-        <h2><span lang="ja">写真は、<br>1枚も増えない。</span><span lang="en">Not one<br>extra copy.</span></h2>
-        <p><span lang="ja">コピーを作らず、同じ写真に保存します。オリジナルは消えません。いつでも元に戻せます。</span><span lang="en">Edits are saved to the same photo, with no copies. The original stays, and you can go back to it at any time.</span></p>
-    </div>
-</section>
-
-<section class="facts">
-    <dl>
-        <div><dt><span lang="ja">都市の名前のフィルム、15本</span><span lang="en">Fifteen films named after cities</span></dt><dd><span lang="ja">色と質感をひとつにまとめました。強さも、質感も、別々に変えられます。</span><span lang="en">Color and texture in one. Adjust the strength of each separately.</span></dd></div>
-        <div><dt><span lang="ja">自分のフィルム</span><span lang="en">Your own films</span></dt><dd><span lang="ja">気に入った1本を元に、自分だけのフィルムを作れます。</span><span lang="en">Start from one you like and make it yours.</span></dd></div>
-        <div><dt><span lang="ja">細かい調整</span><span lang="en">Fine adjustments</span></dt><dd><span lang="ja">露出、ブリリアンス、ブラックポイント、暖かみなど。純正の写真アプリと同じ名前の15項目があります。</span><span lang="en">Exposure, Brilliance, Black Point, Warmth and more. Fifteen adjustments share their names with Apple’s Photos app.</span></dd></div>
-    </dl>
-</section>
-
-<section class="help" id="help">
-    <h2><span lang="ja">困ったとき</span><span lang="en">Help</span></h2>
-    <div class="qa">
-        <details>
-            <summary><span lang="ja">オリジナルに戻したい</span><span lang="en">How do I go back to the original?</span></summary>
-            <p><span lang="ja">同じ写真をDeveloqで開き、「…」（メニュー）から「オリジナルに戻す」を選びます。純正の写真アプリの「元に戻す」でも戻せます。</span><span lang="en">Open the same photo in Develoq, tap the More (…) button, and choose “Revert to Original”. You can also use Revert in Apple’s Photos app.</span></p>
-        </details>
-        <details>
-            <summary><span lang="ja">写真が出てこない</span><span lang="en">My photos don’t appear</span></summary>
-            <p><span lang="ja">iOSの「設定」でDeveloqを開き、「写真」のアクセスを確かめてください。選んだ写真だけを許可しているときは、その写真だけが出ます。動画と、動くGIFは出ません。</span><span lang="en">Open Develoq in the iOS Settings app and check Photos access. If you allowed only selected photos, only those appear. Videos and animated GIFs are not shown.</span></p>
-        </details>
-        <details>
-            <summary><span lang="ja">保存すると、写真は増えますか</span><span lang="en">Does saving add copies?</span></summary>
-            <p><span lang="ja">増えません。コピーを作らず、同じ写真に保存します。シェアの画面で「画像を保存」を選んだときだけ、別の写真が増えます。</span><span lang="en">No. Edits are saved to the same photo. A separate photo is added only if you choose “Save Image” in the share sheet.</span></p>
-        </details>
-        <details>
-            <summary><span lang="ja">シェアすると、撮影場所も渡りますか</span><span lang="en">Does sharing include the location?</span></summary>
-            <p><span lang="ja">撮影場所は外して渡します。撮影日時や機種などの撮影情報は残ります。</span><span lang="en">No, the location is removed. Other details such as the date and device model stay in the image.</span></p>
-        </details>
-    </div>
-    <div class="contact">
-        <p><span lang="ja">見つからないときは、GitHubで聞いてください。書いた内容は誰でも見られるので、人に見せたくない写真や個人情報は載せないでください。</span><span lang="en">Can’t find it? Ask us on GitHub. Anything you post there is public, so please leave out private photos and personal information.</span></p>
-        <a class="button" href="https://github.com/tichise/develoq-support/issues/new?template=bug_report.md"><span lang="ja">バグを報告する</span><span lang="en">Report a bug</span></a>
-        <a class="button" href="https://github.com/tichise/develoq-support/issues/new?template=feature_request.md"><span lang="ja">機能を要望する</span><span lang="en">Request a feature</span></a>
-    </div>
-</section>
-<section class="get">
-    <img src="images/app-icon.png?v=20261231-4" alt="" width="112" height="112" loading="lazy">
-    <h2><span lang="ja">旅を、現像する。</span><span lang="en">Develop the trip.</span></h2>
-    <a class="store"><span class="soon"><span lang="ja">App Storeで近日公開</span><span lang="en">Coming soon to the App Store</span></span><span class="live"><span lang="ja">App Storeでダウンロード</span><span lang="en">Download on the App Store</span></span></a>
-</section>
-</main>
-
-<footer>
-    <span class="brand"><img src="images/app-icon.png?v=20261231-4" alt="" width="28" height="28" loading="lazy">Develoq</span>
-    <a href="privacy.html"><span lang="ja">プライバシーポリシー</span><span lang="en">Privacy Policy</span></a>
-</footer>
-
+<body style="margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;background:#0b0b0c;color:#fff;font:17px/1.8 sans-serif">
+    <p>ページを移しました / This page has moved<br><a href="https://apps.omicro.tokyo/develoq/" style="color:#fff">https://apps.omicro.tokyo/develoq/</a></p>
 </body>
 </html>

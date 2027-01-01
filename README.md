@@ -2,7 +2,9 @@
 
 iPhoneの写真を、見たままに近い自然な色へ整えるアプリ「Develoq」のサポートリポジトリです。
 
-公開ページ: <https://tichise.github.io/develoq-support/>
+公開ページ: <https://apps.omicro.tokyo/develoq/>
+
+`https://tichise.github.io/develoq-support/` は、上のページへ移るだけのページです。アプリとストアの設定が使っているので残しています。
 
 ## お問い合わせ
 
